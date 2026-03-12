@@ -17,41 +17,27 @@ int main(){
         break;
     }
     //calculating numbers//
-    if(options ==1){
         cout<<"input your first number "<<endl;
         cin>>Numb1;
         cout<<"input your secnd number "<<endl;
         cin>>Numb2;
+    if(options ==1){
         Answer= Numb1 + Numb2;
-        cout <<Answer<<endl;
     }
     else if(options==2){
-        cout<<"input your first number "<<endl;
-        cin>>Numb1;
-        cout<<"input your secnd number "<<endl;
-        cin>>Numb2;
         Answer= Numb1 - Numb2;
-        cout <<Answer<<endl;
     }
     else if(options ==3){
-        cout<<"input your first number "<<endl;
-        cin>>Numb1;
-        cout<<"input your secnd number "<<endl;
-        cin>>Numb2;
         Answer= Numb1 * Numb2;
-        cout <<Answer<<endl;
     }
 else if(options ==4){
-        cout<<"input your first number "<<endl;
-        cin>>Numb1;
-        cout<<"input your secnd number "<<endl;
-        cin>>Numb2;
         Answer= Numb1 / Numb2;
-        cout <<Answer<<endl;
 }
 else{
         cout<<"invalid option"<<endl;
+    continue;
 }
+        cout <<Answer<<endl;
     }
     return 0;
 }
